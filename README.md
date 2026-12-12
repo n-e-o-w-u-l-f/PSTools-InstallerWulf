@@ -1,5 +1,7 @@
 # PSTools-InstallerWulf
 
+[English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
+
 Windows PowerShell Tools installer and manager for a centralized `C:\PS` environment.
 
 The repository does **not** redistribute Microsoft PsTools or third-party executable archives. Managed tools are downloaded at install/update time from their original publisher or upstream release source.
